@@ -1,0 +1,1 @@
+Code for GE pre-assignment
